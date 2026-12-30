@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOOP Campus</title>
+<meta name="theme-color" content="#14213d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#/home" aria-label="LOOP home">
+    <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path d="M31 12a14 14 0 1 0 3 9" fill="none" stroke="#2dd4bf" stroke-width="6" stroke-linecap="round"/><circle cx="34" cy="13" r="4.5" fill="#ff7a59"/></svg>
+    <span>LOOP<small>Campus Lost, Found &amp; Exchange</small></span>
+  </a>
+</header>
+<nav id="nav" hidden aria-label="Main">
+  <a href="#/home">Home</a><a href="#/lost">Lost</a><a href="#/found">Found</a>
+  <a href="#/report" class="plus">Report</a><a href="#/dashboard">Dashboard</a><a href="#/profile">Profile</a>
+</nav>
+<main id="view" aria-live="polite"><div class="loading">Loading…</div></main>
+<div id="toast" role="alert"></div>
+<dialog id="dialog"></dialog>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
